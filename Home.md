@@ -22,7 +22,7 @@ To compute the statistical results on the dataset, we refer to the **ShowAllCoun
 
 1. Iterate all the cables.
 2. For each cable, iterate all the landing stations that it passes.
-3. For each landing station, find the country it belongs to, and add its corresponding cable's capacity to that country. Notice that, since a cable may pass more than one landing stations in a country, we only count such cables once for such countries.
+3. For each landing station, find the country it belongs to, and add its corresponding cable's capacity to that country. Notice that, since a cable may pass more than one landing stations in a country, we only count such cables **once** for such countries.
 
 If you need to calculate more metrics, please refer to the source code.
 
@@ -35,7 +35,7 @@ Open the [cablemap.info_modify.htm] (https://github.com/mengxiang0811/Greg-Cable
 
 ### Step 2
 
-From the main menu, we can see that there are four entires, click the "**Country Bandwidth**", and obtain the statistical results.
+From the main menu, we can see that there are four entries, click the "**Country Bandwidth**", and obtain the statistical results.
 
 ![](/mengxiang0811/Greg-Cable-Map-Stat/wiki/images/step2.png)
 
