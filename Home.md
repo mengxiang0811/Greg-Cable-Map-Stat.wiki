@@ -6,15 +6,25 @@ This wiki is about how to run the statistical code in [Greg's Cable Map](http://
 
 ### Data Structures
 
-There are two core entities in the code: the **cables** array and the **landings** array.
+There are two core entities in the source code (Written in Javascript): the **cables** array and the **landings** array.
 
 1. **cables** array
 
-      Each element in the array describes a concrete cable, the information includes the cable's name, capacity, distance, service year, coordinations, landing stations, etc. Notice that, *there are some cables without the capacity information, so their capacity value is "0". Also, a cable can pass multiple landing stations of a single country*.
+      Each element in the array describes a concrete cable, the information includes the cable's name, capacity, distance, service year, coordinations, landing stations, etc. Notice that, *there are some cables without the capacity information, so their capacity value is "0". Also, a cable may pass more than one landing stations in a country*.
 
 2. **landings** array
 
-      Each element in the array describes a landing station, the information includes the station's name, the country it belongs to, coordinations, passing cables, etc. Notice that, there are some cables without the capacity information, so their capacity value is "0".
+      Each element in the array describes a landing station, the information includes the station's name, the country it belongs to, coordinations, connected cables, etc. Notice that, *there are some landing stations without any cables passing them*.
+
+### Computing the dataset
+
+To compute the statistical results on the dataset, we refer to the **ShowAllCountries()** function. The basic idea is illustrated as follows.
+
+1. Iterate all the cables.
+2. For each cable, iterate all the landing stations that it passes.
+3. For each landing station, find the country it belongs to, and add its corresponding cable's capacity to that country. Notice that, since a cable may pass more than one landing stations in a country, we only count such cables once for such countries.
+
+If you need to calculate more metrics, please refer to the source code.
 
 # Running it step by step
 ### Step 1
