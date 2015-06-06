@@ -5,3 +5,4 @@ This wiki is about how to run the statistical code in [Greg's Cable Map](http://
 # Running it Step by Step
 ### Step 1
 
+[[images/step1.png]]
