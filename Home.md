@@ -49,4 +49,4 @@ Click **Finish** button.
 
 Finally, you can see the results in an excel file, which are also shown in the "cablemap_stat.xlsx"
 
-[[images/step8.png]]
+![](/mengxiang0811/Greg-Cable-Map-Stat/wiki/images/step8.png)
