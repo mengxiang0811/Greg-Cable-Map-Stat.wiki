@@ -41,6 +41,12 @@ Check the **Comma** box in the Delimiters section.
 
 ### Step 7
 
-Click **Finish** button. Now, you can see the results in an excel file, which is shown in the "cablemap_stat.xlsx"
+Click **Finish** button.
 
 [[images/step7.png]]
+
+### Step 8
+
+Finally, you can see the results in an excel file, which are also shown in the "cablemap_stat.xlsx"
+
+[[images/step8.png]]
