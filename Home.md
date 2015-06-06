@@ -6,3 +6,7 @@ This wiki is about how to run the statistical code in [Greg's Cable Map](http://
 ### Step 1
 
 [[images/step1.png]]
+
+### Step 2
+
+![](/mengxiang0811/Greg-Cable-Map-Stat/wiki/images/step2.png)
